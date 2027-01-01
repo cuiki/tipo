@@ -12,4 +12,4 @@ This is a prototype by Cuiki. The repository holds the built page, not its sourc
 
 **Feedback:** [open an issue](https://github.com/cuiki/tipo/issues/new) and say what you wanted to do and what happened.
 
-Fonts, icons, palettes, photos and code by others are listed in [licenses.txt](licenses.txt). The rest is © 2026 Cuiki.
+Fonts, icons, palettes, photos and code by others are listed in [licenses.txt](licenses.txt). The rest is © 2027 Cuiki.

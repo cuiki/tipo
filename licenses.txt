@@ -2074,6 +2074,13 @@ Sounds · Cuelume
 MIT. Loaded from jsDelivr, not shipped here: https://github.com/danielwh2/cuelume
 
 ==============================================================================
+Language data · gflanguages by Google
+==============================================================================
+
+Apache License 2.0: https://github.com/googlefonts/lang/blob/main/LICENSE.txt
+The lists of letters that each language needs come from this project. Tipo changed them: it keeps the languages of a million speakers or more and some smaller ones, and marks which families of the catalog have every letter. The other facts about the families of Google Fonts are read from their own files: https://github.com/google/fonts
+
+==============================================================================
 Photos · Unsplash
 ==============================================================================
 
